@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A responsive page layout demonstrating HTML sections, divs, Flexbox, and Grid."
+    >
+    <title>Div Layout | Responsive Layout Practice</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Layout Practice home">LP<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#examples">Examples</a>
+        <a href="#about">About</a>
+        <a class="nav-table-link" href="../table-layout/index.html">Table example</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-content">
+          <p class="eyebrow">Learn by building</p>
+          <h1>Good layouts work on every screen.</h1>
+          <p class="hero-description">
+            Practice the building blocks of the web with simple HTML and responsive CSS.
+            Start small, resize the page, and see how the layout adapts.
+          </p>
+          <a class="button" href="#examples">Explore the examples</a>
+        </div>
+        <div class="hero-note" aria-label="Project focus">
+          <span class="note-icon" aria-hidden="true">&lt;/&gt;</span>
+          <p>HTML structure<br><strong>+</strong> responsive CSS</p>
+        </div>
+      </section>
+
+      <section class="examples" id="examples" aria-labelledby="examples-title">
+        <div class="section-heading">
+          <p class="eyebrow">The building blocks</p>
+          <h2 id="examples-title">What you will practice</h2>
+          <p>Use semantic page sections for meaning and divs to group content for styling.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>HTML structure</h3>
+            <p>Organize a page with a header, navigation, main content, sections, and footer.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>Flexible layouts</h3>
+            <p>Use Flexbox to align items and let navigation links wrap when space is limited.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3>Responsive cards</h3>
+            <p>Use CSS Grid to move from one column on mobile to multiple columns on wider screens.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made for curious beginners.</p>
+      <a href="../table-layout/index.html">View the table example</a>
+    </footer>
+  </body>
+</html>

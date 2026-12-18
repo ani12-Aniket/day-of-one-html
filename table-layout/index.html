@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A responsive student information table built with HTML and CSS."
+    >
+    <title>Student Table | Responsive Layout Practice</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../div-layout/index.html">Layout Practice</a>
+      <nav aria-label="Example pages">
+        <a href="index.html" aria-current="page">Table example</a>
+        <a href="../div-layout/index.html">Div example</a>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">HTML table practice</p>
+        <h1 id="page-title">Student information</h1>
+        <p>
+          Tables are a good choice when information belongs in rows and columns.
+          On a small screen, scroll the table sideways to read every column.
+        </p>
+      </section>
+
+      <div class="table-scroll" role="region" aria-label="Student information table" tabindex="0">
+        <table>
+          <caption>Example courses and enrollment status for four students</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Name</th>
+              <th scope="col">Email</th>
+              <th scope="col">Course</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ST-101</td>
+              <td>Aniket</td>
+              <td><a href="mailto:aniket@example.com">aniket@example.com</a></td>
+              <td>HTML &amp; CSS</td>
+              <td><span class="status status-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>ST-102</td>
+              <td>Kedari </td>
+              <td><a href="mailto:kedari@example.com">kedari@example.com</a></td>
+              <td>Responsive Design</td>
+              <td><span class="status status-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>ST-103</td>
+              <td>Akash</td>
+              <td><a href="mailto:akash@example.com">akash@example.com</a></td>
+              <td>Web Accessibility</td>
+              <td><span class="status status-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>ST-104</td>
+              <td>Nanasaheb</td>
+              <td><a href="mailto:nanasaheb@example.com">nanasaheb@example.com</a></td>
+              <td>CSS Layouts</td>
+              <td><span class="status status-active">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="scroll-hint">On a narrow screen, scroll within the table to see all columns.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>Responsive Layout Practice · A beginner HTML and CSS project</p>
+    </footer>
+  </body>
+</html>
